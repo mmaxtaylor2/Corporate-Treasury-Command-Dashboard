@@ -7,6 +7,16 @@ This project simulates the type of reporting environment used by corporate treas
 ## Live App
 https://corporate-treasury-command-dashboard-4fyjkhjl4wwgzkdrezfydx.streamlit.app
 
+## Snapshot
+
+![Liquidity runway](assets/liquidity_runway.svg)
+
+- Operating cash burns roughly **$1.3–1.4M per month**, taking ending cash from $12.0M (Jan) to $5.3M (Jun)
+- The **$18M undrawn revolver** keeps total liquidity above $23M through the forecast window
+- Revolver utilization sits at **40%** ($12M drawn of $30M)
+
+![Investment ladder](assets/investment_ladder.svg)
+
 ## Key Capabilities
 
 Cash by bank, business unit, and currency
