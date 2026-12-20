@@ -1,100 +1,36 @@
-## Corporate Treasury Command Dashboard
+# Corporate Treasury Dashboard
 
-The Corporate Treasury Command Dashboard is a Streamlit-based analytical control center designed to centralize core treasury functions into a single reporting environment. It provides visibility into liquidity, cash positioning, revolver utilization, investment maturities, and overall short-term financial health.
+**Skills:** Python (pandas, Plotly) · Streamlit · cash positioning · liquidity runway · revolver monitoring · investment ladders
 
-This project simulates the type of reporting environment used by corporate treasury teams, CFOs, and liquidity managers to make informed operational and strategic decisions.
+**[Live app](https://corporate-treasury-command-dashboard-4fyjkhjl4wwgzkdrezfydx.streamlit.app)**
 
-## Live App
-https://corporate-treasury-command-dashboard-4fyjkhjl4wwgzkdrezfydx.streamlit.app
-
-## Snapshot
+I built a one-screen view of what a corporate treasury team checks every day: cash by bank and currency, how long the cash lasts, how much of the revolver is used, and when short-term investments mature.
 
 ![Liquidity runway](assets/liquidity_runway.svg)
 
-- Operating cash burns roughly **$1.3–1.4M per month**, taking ending cash from $12.0M (Jan) to $5.3M (Jun)
-- The **$18M undrawn revolver** keeps total liquidity above $23M through the forecast window
-- Revolver utilization sits at **40%** ($12M drawn of $30M)
+**What I found** (sample data)
+- **Operating cash burns about $1.3–1.4M a month,** taking ending cash from $12.0M in January to $5.3M in June
+- **The $18M of undrawn revolver keeps total liquidity above $23M** through the forecast
+- **The revolver is 40% used** ($12M drawn of $30M)
 
 ![Investment ladder](assets/investment_ladder.svg)
 
-## Key Capabilities
+**Pages:** cash position, liquidity runway, revolver status, investment ladder (money market funds, T-bills, commercial paper) and risk indicators.
 
-Cash by bank, business unit, and currency
-Global liquidity snapshot with runway calculation
-Burn rate to runway translation in weeks
-Revolver capacity and utilization monitoring
-Short-term investment ladder (MMF, T-Bills, Commercial Paper)
-Risk classification based on liquidity stress indicators
-
-## Dashboard Structure
-
-The application consists of the main dashboard and five supporting pages:
-
-Page	Purpose
-Cash Position:	Real-time breakdown of bank balances and total cash
-Liquidity Runway:	Forecasted runway based on burn rate and ending cash
-Revolver Status:	Drawn vs available capacity and utilization percentage
-Investment Ladder:	Maturity ladder for short-term investments
-Risk Indicators:	Liquidity classification based on thresholds and leverage signals
-
-## File Structure
-
-Corporate-Treasury-Command-Dashboard-FINAL/
-├── app.py
-├── pages/
-│   ├── 1_Cash_Position.py
-│   ├── 2_Liquidity_Runway.py
-│   ├── 3_Revolver_Status.py
-│   ├── 4_Investment_Ladder.py
-│   └── 5_Risk_Indicators.py
-├── data/
-│   ├── bank_balances.csv
-│   ├── runway_forecast.csv
-│   ├── revolver_status.csv
-│   └── investments.csv
-├── .gitignore
-├── requirements.txt
-└── README.md
-
-## How to Run
-
-Clone the repository:
-
-git clone https://github.com/mmaxtaylor2/Corporate-Treasury-Command-Dashboard.git
-cd Corporate-Treasury-Command-Dashboard
-
-Install dependencies:
-
+**Run it:**
+```bash
 pip install -r requirements.txt
-
-Launch the dashboard:
-
 streamlit run app.py
+```
 
-The application will open in a browser window.
+## Pipeline
 
-## Requirements
-
-streamlit
-pandas
-plotly
-
-## Data Inputs
-
-The dashboard expects four CSV files in the /data folder:
-
-bank_balances.csv – banking and currency position
-runway_forecast.csv – projected ending cash and burn activity
-revolver_status.csv – revolver facility structure and utilization
-investments.csv – short-term instruments, yields, and maturities
-
-These can be edited to reflect different treasury environments and assumptions.
-
-## Intended Use Case
-
-This project is designed as a portfolio artifact demonstrating:
-
-Treasury reporting workflows
-Liquidity decision-making frameworks
-Corporate finance operational visibility
-Dashboard development for financial stakeholders
+```mermaid
+flowchart LR
+    S0["Bank balances<br/>by entity and currency"]
+    S1["Runway forecast"]
+    S2["Revolver status"]
+    S3["Investment ladder"]
+    S4["Risk flags and<br/>Streamlit pages"]
+    S0 --> S1 --> S2 --> S3 --> S4
+```
