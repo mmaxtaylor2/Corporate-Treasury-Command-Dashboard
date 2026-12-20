@@ -1,8 +1,6 @@
 # Corporate Treasury Dashboard
 
-**Skills:** Python (pandas, Plotly) · Streamlit · cash positioning · liquidity runway · revolver monitoring · investment ladders
-
-**Keywords:** Treasury management · Cash management · Liquidity forecasting · Short-term investments · KPI dashboards
+**Skills:** Python (pandas, Plotly) · Streamlit · cash positioning · liquidity runway · revolver monitoring · investment ladders · treasury management · cash management · liquidity forecasting
 
 **[Live app](https://corporate-treasury-command-dashboard-4fyjkhjl4wwgzkdrezfydx.streamlit.app)**
 
