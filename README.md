@@ -2,6 +2,8 @@
 
 **Skills:** Python (pandas, Plotly) · Streamlit · cash positioning · liquidity runway · revolver monitoring · investment ladders
 
+**Keywords:** Treasury management · Cash management · Liquidity forecasting · Short-term investments · KPI dashboards
+
 **[Live app](https://corporate-treasury-command-dashboard-4fyjkhjl4wwgzkdrezfydx.streamlit.app)**
 
 I built a one-screen view of what a corporate treasury team checks every day: cash by bank and currency, how long the cash lasts, how much of the revolver is used, and when short-term investments mature.
